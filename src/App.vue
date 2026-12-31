@@ -158,23 +158,6 @@
         </div>
       </div>
 
-      <!-- 7. CA Health — security continues -->
-      <div class="feature-wide">
-        <div class="feature-wide-header">
-          <span class="feature-label">Conditional Access Health</span>
-          <h2>30+ CA checks. No manual reviews.</h2>
-          <ul class="feature-list feature-list-cols">
-            <li>Get alerted when a gap appears, instead of checking by hand</li>
-            <li>A "How to Fix" guide for every finding</li>
-            <li>One tenant in detail, or all of them in Security Assessment</li>
-            <li>See which sign-ins no policy protects</li>
-          </ul>
-        </div>
-        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow feature-wide-img--small">
-          <img src="/images/CAHealth.png" alt="ORCHEX CA Health — 30+ checks grouped by severity with How to Fix guides and Sign-in Coverage" />
-        </div>
-      </div>
-
       <!-- 1. User Lifecycle — biggest MSP pain point -->
       <div class="feature-wide">
         <div class="feature-wide-header">
@@ -233,31 +216,20 @@
         </div>
       </div>
 
-      <!-- 5. User Forensics — moved up: strong differentiator -->
+      <!-- 7. CA Health — security continues -->
       <div class="feature-wide">
         <div class="feature-wide-header">
-          <span class="feature-label">User Forensics</span>
-          <h2>Analysis that knows your environment, not just the logs.</h2>
+          <span class="feature-label">Conditional Access Health</span>
+          <h2>30+ CA checks. No manual reviews.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Risk-scored sign-in timeline with an interactive map</li>
-            <li>Impossible travel that knows where your users should be</li>
-            <li>Trusted locations and exceptions cut the noise</li>
-            <li>Inbox rules, file and mailbox activity in one investigation</li>
+            <li>Get alerted when a gap appears, instead of checking by hand</li>
+            <li>A "How to Fix" guide for every finding</li>
+            <li>One tenant in detail, or all of them in Security Assessment</li>
+            <li>See which sign-ins no policy protects</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 1.63">
-            <img src="/images/Forensic-impossible_travel.png" alt="ORCHEX User Forensics — sign-in timeline with impossible travel detection" />
-            <div class="feature-sub-caption">
-              <strong>Sign-In Analysis</strong>
-            </div>
-          </div>
-          <div class="feature-wide-img" style="flex: 1.68">
-            <img src="/images/Forensic.png" alt="ORCHEX User Forensics — structured investigation checklist" />
-            <div class="feature-sub-caption">
-              <strong>Forensic Checklist</strong>
-            </div>
-          </div>
+        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow feature-wide-img--small">
+          <img src="/images/CAHealth.png" alt="ORCHEX CA Health — 30+ checks grouped by severity with How to Fix guides and Sign-in Coverage" />
         </div>
       </div>
 
@@ -283,6 +255,34 @@
             <img src="/images/Licenses.png" alt="ORCHEX License Management — usage, availability and seats per SKU" />
             <div class="feature-sub-caption">
               <strong>Licenses — usage, availability and seats per SKU</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. User Forensics — moved up: strong differentiator -->
+      <div class="feature-wide">
+        <div class="feature-wide-header">
+          <span class="feature-label">User Forensics</span>
+          <h2>Analysis that knows your environment, not just the logs.</h2>
+          <ul class="feature-list feature-list-cols">
+            <li>Risk-scored sign-in timeline with an interactive map</li>
+            <li>Impossible travel that knows where your users should be</li>
+            <li>Trusted locations and exceptions cut the noise</li>
+            <li>Inbox rules, file and mailbox activity in one investigation</li>
+          </ul>
+        </div>
+        <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 1.63">
+            <img src="/images/Forensic-impossible_travel.png" alt="ORCHEX User Forensics — sign-in timeline with impossible travel detection" />
+            <div class="feature-sub-caption">
+              <strong>Sign-In Analysis</strong>
+            </div>
+          </div>
+          <div class="feature-wide-img" style="flex: 1.68">
+            <img src="/images/Forensic.png" alt="ORCHEX User Forensics — structured investigation checklist" />
+            <div class="feature-sub-caption">
+              <strong>Forensic Checklist</strong>
             </div>
           </div>
         </div>
