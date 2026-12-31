@@ -135,34 +135,6 @@
         </div>
       </div>
 
-      <!-- 1. User Lifecycle — biggest MSP pain point -->
-      <div class="feature-wide">
-        <div class="feature-wide-header">
-          <span class="feature-label">User Lifecycle</span>
-          <h2>Onboard in minutes. Offboard safely.</h2>
-          <ul class="feature-list feature-list-cols">
-            <li>Licenses, groups and Teams in one flow</li>
-            <li>Copy the setup of an existing user</li>
-            <li>Guided offboarding: mailbox, licenses and access</li>
-            <li>Review everything before it runs</li>
-          </ul>
-        </div>
-        <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 1.264">
-            <img src="/images/UserOnboard.png" alt="ORCHEX User Onboarding — results" />
-            <div class="feature-sub-caption">
-              <strong>Onboarding — Results</strong>
-            </div>
-          </div>
-          <div class="feature-wide-img" style="flex: 1.348">
-            <img src="/images/UserOffboard.png" alt="ORCHEX User Offboarding — configure actions" />
-            <div class="feature-sub-caption">
-              <strong>Offboarding — Configure Actions</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <!-- 6. Security Assessment — tenant security posture -->
       <div class="feature-wide">
         <div class="feature-wide-header">
@@ -200,6 +172,34 @@
         </div>
         <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow feature-wide-img--small">
           <img src="/images/CAHealth.png" alt="ORCHEX CA Health — 30+ checks grouped by severity with How to Fix guides and Sign-in Coverage" />
+        </div>
+      </div>
+
+      <!-- 1. User Lifecycle — biggest MSP pain point -->
+      <div class="feature-wide">
+        <div class="feature-wide-header">
+          <span class="feature-label">User Lifecycle</span>
+          <h2>Onboard in minutes. Offboard safely.</h2>
+          <ul class="feature-list feature-list-cols">
+            <li>Licenses, groups and Teams in one flow</li>
+            <li>Copy the setup of an existing user</li>
+            <li>Guided offboarding: mailbox, licenses and access</li>
+            <li>Review everything before it runs</li>
+          </ul>
+        </div>
+        <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 1.264">
+            <img src="/images/UserOnboard.png" alt="ORCHEX User Onboarding — results" />
+            <div class="feature-sub-caption">
+              <strong>Onboarding — Results</strong>
+            </div>
+          </div>
+          <div class="feature-wide-img" style="flex: 1.348">
+            <img src="/images/UserOffboard.png" alt="ORCHEX User Offboarding — configure actions" />
+            <div class="feature-sub-caption">
+              <strong>Offboarding — Configure Actions</strong>
+            </div>
+          </div>
         </div>
       </div>
 
