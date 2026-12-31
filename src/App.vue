@@ -149,8 +149,8 @@
           </ul>
         </div>
         <div class="feature-wide-img-row feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 1.79">
-            <img src="/images/SecurityAssesment.png" alt="ORCHEX Security Assessment — Exchange Online checks grouped by category with risk levels, baseline sources and standard badges" />
+          <div class="feature-wide-img" style="flex: 2.29">
+            <img src="/images/SecurityAssesment.png" alt="ORCHEX Security Assessment — checks across all tenants with pass results, and one check opened to show its trend since the start" />
           </div>
           <div class="feature-wide-img" style="flex: 1.76">
             <img src="/images/SecurityAssesmentConfig.png" alt="ORCHEX Security Assessment Config — toggle checks per category, with app exclusion lists for the application-security checks" />
