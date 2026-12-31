@@ -135,6 +135,34 @@
         </div>
       </div>
 
+      <!-- 1. User Lifecycle — biggest MSP pain point -->
+      <div class="feature-wide">
+        <div class="feature-wide-header">
+          <span class="feature-label">User Lifecycle</span>
+          <h2>Onboard in minutes. Offboard safely.</h2>
+          <ul class="feature-list feature-list-cols">
+            <li>Licenses, groups and Teams in one flow</li>
+            <li>Copy the setup of an existing user</li>
+            <li>Guided offboarding: mailbox, licenses and access</li>
+            <li>Review everything before it runs</li>
+          </ul>
+        </div>
+        <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 1.264">
+            <img src="/images/UserOnboard.png" alt="ORCHEX User Onboarding — results" />
+            <div class="feature-sub-caption">
+              <strong>Onboarding — Results</strong>
+            </div>
+          </div>
+          <div class="feature-wide-img" style="flex: 1.348">
+            <img src="/images/UserOffboard.png" alt="ORCHEX User Offboarding — configure actions" />
+            <div class="feature-sub-caption">
+              <strong>Offboarding — Configure Actions</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- 6. Security Assessment — tenant security posture -->
       <div class="feature-wide">
         <div class="feature-wide-header">
@@ -158,30 +186,20 @@
         </div>
       </div>
 
-      <!-- 6. License Management — cost savings -->
+      <!-- 7. CA Health — security continues -->
       <div class="feature-wide">
         <div class="feature-wide-header">
-          <span class="feature-label">License Management</span>
-          <h2>Spot wasted spend at a glance.</h2>
+          <span class="feature-label">Conditional Access Health</span>
+          <h2>30+ CA checks. No manual reviews.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Unused, expiring and overused licenses in one view</li>
-            <li>Click any card to filter the table</li>
-            <li>Per tenant or across all tenants</li>
+            <li>Get alerted when a gap appears, instead of checking by hand</li>
+            <li>A "How to Fix" guide for every finding</li>
+            <li>One tenant in detail, or all of them in Security Assessment</li>
+            <li>See which sign-ins no policy protects</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 2.07">
-            <img src="/images/LicensesOverview.png" alt="ORCHEX License Overview — unused licenses, idle seats, distribution and expiring subscriptions" />
-            <div class="feature-sub-caption">
-              <strong>Overview — click any card to filter the table</strong>
-            </div>
-          </div>
-          <div class="feature-wide-img" style="flex: 1.86">
-            <img src="/images/Licenses.png" alt="ORCHEX License Management — usage, availability and seats per SKU" />
-            <div class="feature-sub-caption">
-              <strong>Licenses — usage, availability and seats per SKU</strong>
-            </div>
-          </div>
+        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow feature-wide-img--small">
+          <img src="/images/CAHealth.png" alt="ORCHEX CA Health — 30+ checks grouped by severity with How to Fix guides and Sign-in Coverage" />
         </div>
       </div>
 
@@ -192,7 +210,7 @@
           <h2>One row. Complete picture. Every number a filter.</h2>
           <ul class="feature-list feature-list-cols">
             <li>Identity, mailbox and MFA in one row</li>
-            <li>Search users across every tenant</li>
+            <li>Search users across every tenant and edit them in place</li>
             <li>Click any stat card to filter the list</li>
             <li>Licenses and last sign-in at a glance</li>
           </ul>
@@ -243,107 +261,47 @@
         </div>
       </div>
 
-      <!-- 18. Teams -->
+      <!-- 6. License Management — cost savings -->
       <div class="feature-wide">
         <div class="feature-wide-header">
-          <span class="feature-label">Teams</span>
-          <h2>Every team, and the storage it is actually using.</h2>
+          <span class="feature-label">License Management</span>
+          <h2>Spot wasted spend at a glance.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Real storage and file count for every team</li>
-            <li>Find teams with guests, no activity or many owners</li>
-            <li>Per tenant or all tenants, with CSV export</li>
+            <li>Unused, expiring and overused licenses in one view</li>
+            <li>Click any card to filter the table</li>
+            <li>Per tenant or across all tenants</li>
           </ul>
         </div>
         <div class="feature-wide-img-row feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 1.79">
-            <img src="/images/TeamsOverview.png" alt="ORCHEX Teams Overview — tenant storage, visibility split and storage per team" />
+          <div class="feature-wide-img" style="flex: 2.07">
+            <img src="/images/LicensesOverview.png" alt="ORCHEX License Overview — unused licenses, idle seats, distribution and expiring subscriptions" />
             <div class="feature-sub-caption">
-              <strong>Overview — storage per team, largest first</strong>
+              <strong>Overview — click any card to filter the table</strong>
             </div>
           </div>
-          <div class="feature-wide-img" style="flex: 1.70">
-            <img src="/images/Teams.png" alt="ORCHEX Teams — members, owners, guests, channels and storage per team" />
+          <div class="feature-wide-img" style="flex: 1.86">
+            <img src="/images/Licenses.png" alt="ORCHEX License Management — usage, availability and seats per SKU" />
             <div class="feature-sub-caption">
-              <strong>Teams — owners, guests and channels in one row</strong>
+              <strong>Licenses — usage, availability and seats per SKU</strong>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- 8. User Details -->
+      <!-- Intune — managed devices -->
       <div class="feature-wide">
         <div class="feature-wide-header">
-          <span class="feature-label">User Details</span>
-          <h2>Every detail about a user, in one place.</h2>
+          <span class="feature-label">Intune</span>
+          <h2>Every managed device, across every tenant.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Mailbox, MFA, licenses, sign-ins and roles in tabs</li>
-            <li>Edit user properties in place</li>
-            <li>Status cards show what needs attention</li>
+            <li>Non-compliant, stale and unencrypted devices in one click</li>
+            <li>Sync, reboot or retire straight from the list</li>
+            <li>Windows lifecycle: out of support and ready for Windows 11</li>
+            <li>Plus compliance and configuration policies, apps, scripts and Autopilot</li>
           </ul>
         </div>
         <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow">
-          <img src="/images/UserDetails.png" alt="ORCHEX User Details — tabbed per-user view with inline editing" />
-        </div>
-      </div>
-
-      <!-- 1. User Lifecycle — biggest MSP pain point -->
-      <div class="feature-wide">
-        <div class="feature-wide-header">
-          <span class="feature-label">User Lifecycle</span>
-          <h2>Onboard in minutes. Offboard safely.</h2>
-          <ul class="feature-list feature-list-cols">
-            <li>Licenses, groups and Teams in one flow</li>
-            <li>Copy the setup of an existing user</li>
-            <li>Guided offboarding: mailbox, licenses and access</li>
-            <li>Review everything before it runs</li>
-          </ul>
-        </div>
-        <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 1.264">
-            <img src="/images/UserOnboard.png" alt="ORCHEX User Onboarding — results" />
-            <div class="feature-sub-caption">
-              <strong>Onboarding — Results</strong>
-            </div>
-          </div>
-          <div class="feature-wide-img" style="flex: 1.348">
-            <img src="/images/UserOffboard.png" alt="ORCHEX User Offboarding — configure actions" />
-            <div class="feature-sub-caption">
-              <strong>Offboarding — Configure Actions</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 7. CA Health — security continues -->
-      <div class="feature-wide">
-        <div class="feature-wide-header">
-          <span class="feature-label">Conditional Access Health</span>
-          <h2>30+ CA checks. No manual reviews.</h2>
-          <ul class="feature-list feature-list-cols">
-            <li>Get alerted when a gap appears, instead of checking by hand</li>
-            <li>A "How to Fix" guide for every finding</li>
-            <li>One tenant in detail, or all of them in Security Assessment</li>
-            <li>See which sign-ins no policy protects</li>
-          </ul>
-        </div>
-        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow feature-wide-img--small">
-          <img src="/images/CAHealth.png" alt="ORCHEX CA Health — 30+ checks grouped by severity with How to Fix guides and Sign-in Coverage" />
-        </div>
-      </div>
-
-      <!-- 12. Enterprise Applications — credential management . Hidden for now (2026-12-31) until there is a better screenshot: remove v-if="false" to show it. -->
-      <div v-if="false" class="feature-wide">
-        <div class="feature-wide-header">
-          <span class="feature-label">Enterprise Applications</span>
-          <h2>Every app credential, across every tenant.</h2>
-          <ul class="feature-list feature-list-cols">
-            <li>Certificates and secrets for every app</li>
-            <li>See what is expired or expiring next</li>
-            <li>Drill into credentials and owners from any row</li>
-          </ul>
-        </div>
-        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow">
-          <img src="/images/EnterpriseApps.png" alt="ORCHEX Enterprise Applications — credential expiry across all tenants" />
+          <img src="/images/IntuneDevices.png" alt="ORCHEX Intune Devices — compliance, encryption and last sync with smart filters" />
         </div>
       </div>
 
@@ -360,24 +318,6 @@
             <li>Full audit trail of who, when and how long</li>
             <li>Revoke with one click</li>
           </ul>
-        </div>
-      </div>
-
-      <!-- 10. Quick Actions — efficiency. Hidden for now (2026-11-08), not removed: v-if="false" keeps the
-           markup and the screenshot, and removing the attribute shows it again. -->
-      <div v-if="false" class="feature-row">
-        <div class="feature-text">
-          <span class="feature-label">Quick Actions</span>
-          <h2>Every action, one keystroke away.</h2>
-          <p>A command palette for M365 management — 50+ actions, instantly searchable.</p>
-          <ul class="feature-list">
-            <li>Context-aware — auto-fills tenant and user when opened in context</li>
-            <li>Pinnable quick action bar with your most-used actions</li>
-            <li>Configurable — show, hide and reorder actions to fit your workflow</li>
-          </ul>
-        </div>
-        <div class="feature-img">
-          <img src="/images/QuickActions.png" alt="ORCHEX Quick Actions command palette" />
         </div>
       </div>
 
@@ -423,6 +363,83 @@
         </div>
       </div>
 
+      <!-- 18. Teams Hidden (2026-12-31) to keep the page short: remove v-if="false" to show it. -->
+      <div v-if="false" class="feature-wide">
+        <div class="feature-wide-header">
+          <span class="feature-label">Teams</span>
+          <h2>Every team, and the storage it is actually using.</h2>
+          <ul class="feature-list feature-list-cols">
+            <li>Real storage and file count for every team</li>
+            <li>Find teams with guests, no activity or many owners</li>
+            <li>Per tenant or all tenants, with CSV export</li>
+          </ul>
+        </div>
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 1.79">
+            <img src="/images/TeamsOverview.png" alt="ORCHEX Teams Overview — tenant storage, visibility split and storage per team" />
+            <div class="feature-sub-caption">
+              <strong>Overview — storage per team, largest first</strong>
+            </div>
+          </div>
+          <div class="feature-wide-img" style="flex: 1.70">
+            <img src="/images/Teams.png" alt="ORCHEX Teams — members, owners, guests, channels and storage per team" />
+            <div class="feature-sub-caption">
+              <strong>Teams — owners, guests and channels in one row</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. User Details Hidden (2026-12-31) to keep the page short: remove v-if="false" to show it. -->
+      <div v-if="false" class="feature-wide">
+        <div class="feature-wide-header">
+          <span class="feature-label">User Details</span>
+          <h2>Every detail about a user, in one place.</h2>
+          <ul class="feature-list feature-list-cols">
+            <li>Mailbox, MFA, licenses, sign-ins and roles in tabs</li>
+            <li>Edit user properties in place</li>
+            <li>Status cards show what needs attention</li>
+          </ul>
+        </div>
+        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow feature-wide-img--small">
+          <img src="/images/UserDetails.png" alt="ORCHEX User Details — tabbed per-user view with inline editing" />
+        </div>
+      </div>
+
+      <!-- 12. Enterprise Applications — credential management . Hidden for now (2026-12-31) until there is a better screenshot: remove v-if="false" to show it. -->
+      <div v-if="false" class="feature-wide">
+        <div class="feature-wide-header">
+          <span class="feature-label">Enterprise Applications</span>
+          <h2>Every app credential, across every tenant.</h2>
+          <ul class="feature-list feature-list-cols">
+            <li>Certificates and secrets for every app</li>
+            <li>See what is expired or expiring next</li>
+            <li>Drill into credentials and owners from any row</li>
+          </ul>
+        </div>
+        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow">
+          <img src="/images/EnterpriseApps.png" alt="ORCHEX Enterprise Applications — credential expiry across all tenants" />
+        </div>
+      </div>
+
+      <!-- 10. Quick Actions — efficiency. Hidden for now (2026-11-08), not removed: v-if="false" keeps the
+           markup and the screenshot, and removing the attribute shows it again. -->
+      <div v-if="false" class="feature-row">
+        <div class="feature-text">
+          <span class="feature-label">Quick Actions</span>
+          <h2>Every action, one keystroke away.</h2>
+          <p>A command palette for M365 management — 50+ actions, instantly searchable.</p>
+          <ul class="feature-list">
+            <li>Context-aware — auto-fills tenant and user when opened in context</li>
+            <li>Pinnable quick action bar with your most-used actions</li>
+            <li>Configurable — show, hide and reorder actions to fit your workflow</li>
+          </ul>
+        </div>
+        <div class="feature-img">
+          <img src="/images/QuickActions.png" alt="ORCHEX Quick Actions command palette" />
+        </div>
+      </div>
+
       <!-- 21. User Actions — UI detail. Hidden for now (2026-11-08), not removed: removing v-if="false" shows it again. -->
       <div v-if="false" class="feature-row">
         <div class="feature-text">
@@ -457,9 +474,8 @@
         </div>
       </div>
 
-
-      <!-- 20. Portal Health — internal ops -->
-      <div class="feature-wide">
+      <!-- 20. Portal Health — internal ops Hidden (2026-12-31) to keep the page short: remove v-if="false" to show it. -->
+      <div v-if="false" class="feature-wide">
         <div class="feature-wide-header">
           <span class="feature-label">Portal Health</span>
           <h2>A dedicated page for what's happening inside your portal.</h2>
@@ -469,13 +485,13 @@
             <li>Resolves itself when the system recovers</li>
           </ul>
         </div>
-        <div class="feature-wide-img feature-wide-img--glow">
+        <div class="feature-wide-img feature-wide-img--glow feature-wide-img--small feature-wide-img--medium">
           <img src="/images/Health.png" alt="ORCHEX Portal Health — system task monitoring" />
         </div>
       </div>
 
       <div class="features-more">
-        <p>And more: mailboxes, transport rules, quarantine, risky users and sign-in logs. Only what MSPs actually use every day.</p>
+        <p>And more: mailboxes, Teams, transport rules, quarantine, risky users and sign-in logs. Only what MSPs actually use every day.</p>
       </div>
 
     </section>
@@ -1228,7 +1244,13 @@ const faqItems = [
   }
 }
 .feature-wide-img--small {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
   max-width: 620px;
+}
+.feature-wide-img--medium {
+  max-width: 760px;
 }
 .feature-wide-img-row {
   display: flex;
