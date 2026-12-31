@@ -491,7 +491,26 @@
       </div>
 
       <div class="features-more">
-        <p>And more: mailboxes, Teams, transport rules, quarantine, risky users and sign-in logs. Only what MSPs actually use every day.</p>
+        <h3>And much more</h3>
+        <div class="features-more-grid">
+          <div>
+            <h4>Exchange Online</h4>
+            <p>Message trace, quarantine, mailbox permissions and mail protection policies</p>
+          </div>
+          <div>
+            <h4>SharePoint &amp; OneDrive</h4>
+            <p>Sites, storage and sharing links you can revoke</p>
+          </div>
+          <div>
+            <h4>Privileged access</h4>
+            <p>JIT admin with approval, Entra roles &amp; PIM, break-glass account</p>
+          </div>
+          <div>
+            <h4>Security &amp; reporting</h4>
+            <p>Defender incidents, domain and DNS analysis, branded PDF client reports</p>
+          </div>
+        </div>
+        <p class="features-more-note">Built around what MSPs actually do every day.</p>
       </div>
 
     </section>
@@ -1301,17 +1320,45 @@ const faqItems = [
 }
 .features-more {
   text-align: center;
-  padding: 2rem 3rem;
+  padding: 2rem;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--bg-card);
 }
+.features-more h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+.features-more-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  text-align: left;
+}
+.features-more h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
 .features-more p {
-  font-size: 0.95rem;
-  line-height: 1.75;
+  font-size: 0.875rem;
+  line-height: 1.65;
   color: var(--text-muted);
-  max-width: 680px;
-  margin: 0 auto;
+}
+.features-more .features-more-note {
+  margin-top: 1.5rem;
+}
+@media (max-width: 768px) {
+  .features-more-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .features-more-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .feature-sub-caption {
