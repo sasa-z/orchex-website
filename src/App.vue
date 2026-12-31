@@ -21,7 +21,7 @@
     <!-- HERO -->
     <section class="hero">
       <div class="hero-head">
-        <div class="hero-badge">Limited Pilot Spots</div>
+        <div class="hero-badge">Pilot applications close March 31, 2027</div>
         <h1 class="hero-title">
           Manage, monitor and secure <br />
           <span class="accent">every Microsoft 365 tenant from one place.</span>
@@ -516,7 +516,7 @@
         <div class="pricing-card pricing-card--pilot">
           <div class="pricing-card-top">
             <span class="pricing-plan-name">Pilot Program</span>
-            <p class="pricing-plan-desc">For MSPs that want to be involved early. Limited spots.</p>
+            <p class="pricing-plan-desc">For MSPs that want to be involved early. Limited spots, applications close March 31, 2027.</p>
           </div>
           <div class="pricing-amount">
             <div class="pricing-amount-main">
@@ -623,7 +623,7 @@
           </div>
           <div class="faq-item">
             <h3>How many tenants can I connect?</h3>
-            <p>There is no hard cap. Standard pricing will be announced after the pilot program. Pilot partners convert at a preferential rate — locked in for 5 years.</p>
+            <p>There is no hard cap. Pilot partners convert at a preferential rate — locked in for 5 years.</p>
           </div>
           <div class="faq-item">
             <h3>Why isn't ORCHEX "unlimited tenants" for one flat price?</h3>
@@ -700,7 +700,7 @@
     <!-- CONTACT -->
     <section class="contact">
       <h2>If this is the portal you've been looking for —</h2>
-      <p>The pilot is live. A few slots are still open.</p>
+      <p>The pilot is live. Applications close March 31, 2027, with your pilot rate locked in for 5 years.</p>
       <a href="https://tally.so/r/dWABZA" target="_blank" class="btn-primary">Apply for Pilot</a>
     </section>
 
