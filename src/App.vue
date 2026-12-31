@@ -318,11 +318,11 @@
       <div class="feature-wide">
         <div class="feature-wide-header">
           <span class="feature-label">Conditional Access Health</span>
-          <h2>30+ CA checks. Instant results. Step-by-step fixes.</h2>
+          <h2>30+ CA checks. No manual reviews.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Findings grouped by severity</li>
+            <li>Get alerted when a gap appears, instead of checking by hand</li>
             <li>A "How to Fix" guide for every finding</li>
-            <li>Microsoft Zero Trust baseline at a glance</li>
+            <li>One tenant in detail, or all of them in Security Assessment</li>
             <li>See which sign-ins no policy protects</li>
           </ul>
         </div>
