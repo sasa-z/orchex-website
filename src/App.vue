@@ -333,7 +333,7 @@
           </ul>
         </div>
         <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing feature-wide-img-row--small">
-          <div class="feature-wide-img" style="flex: 1.04">
+          <div class="feature-wide-img" style="flex: 1.05">
             <img src="/images/BulkGroupDelete.png" alt="ORCHEX bulk delete — warning, groups in use skipped and type-to-confirm" />
             <div class="feature-sub-caption">
               <strong>Confirm — see what will happen first</strong>
@@ -1294,7 +1294,7 @@ const faqItems = [
 }
 /* Dialog shots are small on screen already, so their row stays narrow */
 .feature-wide-img-row--small {
-  width: min(760px, 94vw);
+  width: min(620px, 94vw);
 }
 .feature-wide-img .feature-sub-caption {
   margin-top: 1rem;
