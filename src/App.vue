@@ -38,9 +38,9 @@
           <a href="#features" class="btn-ghost">Explore features →</a>
         </div>
         <ul class="hero-checklist">
-          <li>Active alerts across all tenants</li>
           <li>Standards enforcement &amp; remediation</li>
-          <li>User forensics and investigations</li>
+          <li>Active alerts across all tenants</li>
+          <li>Scheduled security assessments</li>
         </ul>
       </div>
       <div class="hero-shot">
