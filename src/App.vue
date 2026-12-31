@@ -20,26 +20,32 @@
 
     <!-- HERO -->
     <section class="hero">
-      <div class="hero-badge">Limited Pilot Spots</div>
-      <h1 class="hero-title">
-        Manage, monitor and secure<br />
-        <span class="accent">every Microsoft 365 tenant from one place.</span>
-      </h1>
-      <p class="hero-sub">
-        Built after 8 years inside MSPs — cross-tenant from day one,
-        opinionated by design, focused on what you actually do every day,
-        not everything Microsoft exposes.
-      </p>
-      <div class="hero-actions">
-        <a href="https://tally.so/r/dWABZA" target="_blank" class="btn-primary">Apply for Pilot</a>
-        <a href="#features" class="btn-ghost">Explore features →</a>
+      <div class="hero-head">
+        <div class="hero-badge">Limited Pilot Spots</div>
+        <h1 class="hero-title">
+          Manage, monitor and secure <br />
+          <span class="accent">every Microsoft 365 tenant from one place.</span>
+        </h1>
       </div>
-      <ul class="hero-checklist">
-        <li>Active alerts across all tenants</li>
-        <li>Standards enforcement &amp; remediation</li>
-        <li>User forensics and investigations</li>
-      </ul>
-      <p class="hero-trust">A US-based MSP with a 10-person team managing ~100 tenants has been running ORCHEX in production for 60+ days.</p>
+      <div class="hero-copy">
+        <p class="hero-sub">
+          Built after 8 years inside MSPs — cross-tenant from day one,
+          opinionated by design, focused on what you actually do every day,
+          not everything Microsoft exposes.
+        </p>
+        <div class="hero-actions">
+          <a href="https://tally.so/r/dWABZA" target="_blank" class="btn-primary">Apply for Pilot</a>
+          <a href="#features" class="btn-ghost">Explore features →</a>
+        </div>
+        <ul class="hero-checklist">
+          <li>Active alerts across all tenants</li>
+          <li>Standards enforcement &amp; remediation</li>
+          <li>User forensics and investigations</li>
+        </ul>
+      </div>
+      <div class="hero-shot">
+        <img src="/images/Dashboard-hero.png" alt="ORCHEX tenant dashboard" />
+      </div>
     </section>
 
     <!-- HOW IT WORKS -->
@@ -53,39 +59,53 @@
           <div class="how-step">
             <div class="how-step-num">01</div>
             <h3>Problems surface. You don't hunt for them.</h3>
-            <p>Active alerts, portal health warnings, expiring credentials — each with a dedicated view, surfaced automatically.</p>
+            <p>Alerts, health warnings and expiring credentials come to you.</p>
           </div>
           <div class="how-step">
             <div class="how-step-num">02</div>
             <h3>Opinionated by design</h3>
-            <p>ORCHEX intentionally doesn't try to be everything Microsoft can do. It focuses on what MSPs actually use every day — and makes those workflows exceptional.</p>
+            <p>Not everything Microsoft can do. What MSPs use every day, done well.</p>
           </div>
           <div class="how-step">
             <div class="how-step-num">03</div>
             <h3>Built with care for the details</h3>
-            <p>Every screen is made to answer the question you came with. Fewer clicks, fewer surprises, nothing to decode.</p>
+            <p>Fewer clicks, fewer surprises, nothing to decode.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- DASHBOARD SHOWCASE -->
-    <section class="stats-showcase">
-      <div class="stats-showcase-inner">
-        <div class="feature-wide-header" style="text-align: center; align-items: center;">
-          <span class="feature-label">Dashboard</span>
-          <h2>The metrics that matter, always within reach.</h2>
-        </div>
-        <div class="feature-wide-img">
-          <img src="/images/Dashboard.png" alt="ORCHEX Dashboard with Quick View panel" />
-        </div>
-      </div>
-    </section>
-
-
-
     <!-- FEATURES -->
     <section class="features" id="features">
+
+      <!-- 3. Standards — cross-tenant automation, key differentiator -->
+      <div class="feature-wide">
+        <div class="feature-wide-header">
+          <span class="feature-label">Standards</span>
+          <h2>Define once. Enforce across every tenant, automatically.</h2>
+          <ul class="feature-list feature-list-cols">
+            <li>Ready-made security baselines in one click</li>
+            <li>Drift gets fixed automatically</li>
+            <li>Test on pilot tenants before rolling out</li>
+            <li>See what changed, when, and what was put back</li>
+          </ul>
+        </div>
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 2.27">
+            <img src="/images/Standards.png" alt="ORCHEX Standards Templates — enforce settings across all tenants" />
+            <div class="feature-sub-caption">
+              <strong>Standards Templates</strong>
+            </div>
+          </div>
+          <div class="feature-wide-img" style="flex: 2.38">
+            <img src="/images/StandardsComplianceTrend.png" alt="ORCHEX Standards Compliance trend — daily compliance across all tenants" />
+            <div class="feature-sub-caption">
+              <strong>Compliance Trend</strong>
+            </div>
+          </div>
+        </div>
+
+      </div>
 
       <!-- 4. Security Alerting — urgent for MSPs -->
       <div class="feature-wide">
@@ -93,17 +113,14 @@
           <span class="feature-label">Security Alerting</span>
           <h2>Detect it. Investigate it. Fix it. All in one place.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Snooze for 7, 14, or 30 days — auto-re-activates if the issue persists</li>
-            <li>Email and webhook on first detection — one summary per tenant, not per individual alert</li>
-            <li>Contextual row actions: resolve, view sign-ins, manage MFA — right from the alert row</li>
-            <li>Auto-resolves stateful alerts when the issue is gone — no manual cleanup</li>
-            <li>Per-alert-type thresholds, excluded tenants, admin notes, and frequency controls</li>
-            <li>Per-user bell subscriptions — subscribe only to the alert types you care about</li>
-            <li>Trend view — alert volume over time, stacked by type, click any bar to drill into per-tenant breakdown</li>
+            <li>50+ alert types, from break-glass sign-ins to new OAuth app consents</li>
+            <li>Fix it right from the alert row</li>
+            <li>One summary per tenant by email or webhook, not a flood</li>
+            <li>Different rules per client: thresholds, exclusions and snooze</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row">
-          <div class="feature-wide-img" style="flex: 1.63">
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 1.77">
             <img src="/images/AlertsTable.png" alt="ORCHEX Security Alerts — active alerts across all tenants" />
             <div class="feature-sub-caption">
               <strong>Active Alerts</strong>
@@ -118,36 +135,27 @@
         </div>
       </div>
 
-      <!-- 3. Standards — cross-tenant automation, key differentiator -->
+      <!-- 6. Security Assessment — tenant security posture -->
       <div class="feature-wide">
         <div class="feature-wide-header">
-          <span class="feature-label">Standards</span>
-          <h2>Define once. Enforce across every tenant, automatically.</h2>
+          <span class="feature-label">Security Assessment</span>
+          <h2>Every tenant's security posture. One scheduled scan.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Assign templates to individual tenants or all tenants at once</li>
-            <li>Scheduled enforcement or manual-only execution per template</li>
-            <li>Tag and organise templates — Recommended, Onboarding, and custom tags</li>
-            <li>Multiple standards per template, any combination of categories</li>
-            <li>One-click recommended templates — ORCHEX creates curated workload packs (baseline, email, identity, SharePoint, Teams), report-only and ready to review</li>
-            <li>Automatic remediation — non-compliant settings are corrected on the next enforcement run, no manual action needed</li>
-            <li>Track compliance over time — daily % across all tenants, with per-tenant drill-down at any point in history</li>
+            <li>90+ read-only checks: Exchange, Entra ID, Intune and Conditional Access</li>
+            <li>Based on CISA SCuBA, CIS and Microsoft Zero Trust</li>
+            <li>Finds expired credentials and risky app permissions</li>
+            <li>See which findings a standard can fix for you</li>
+            <li>Scheduled for all tenants, or on demand</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row">
-          <div class="feature-wide-img" style="flex: 2.35">
-            <img src="/images/Standards.png" alt="ORCHEX Standards Templates — enforce settings across all tenants" />
-            <div class="feature-sub-caption">
-              <strong>Standards Templates</strong>
-            </div>
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 1.79">
+            <img src="/images/SecurityAssesment.png" alt="ORCHEX Security Assessment — Exchange Online checks grouped by category with risk levels, baseline sources and standard badges" />
           </div>
-          <div class="feature-wide-img" style="flex: 2.32">
-            <img src="/images/StandardsCompliance.png" alt="ORCHEX Standards Compliance — track compliance across all tenants" />
-            <div class="feature-sub-caption">
-              <strong>Standards Compliance</strong>
-            </div>
+          <div class="feature-wide-img" style="flex: 1.76">
+            <img src="/images/SecurityAssesmentConfig.png" alt="ORCHEX Security Assessment Config — toggle checks per category, with app exclusion lists for the application-security checks" />
           </div>
         </div>
-
       </div>
 
       <!-- 6. License Management — cost savings -->
@@ -156,14 +164,13 @@
           <span class="feature-label">License Management</span>
           <h2>Spot wasted spend at a glance.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Smart filters: Unused, Expiring &lt;30d, Has Expired, Fully Suspended</li>
-            <li>Click any overview card — unused, expiring, with warnings — to filter the table to exactly those licenses</li>
-            <li>Idle seats, license distribution and usage bands, per tenant or across all tenants</li>
-            <li>Overutilised SKUs surfaced next to unused ones — both sides of the waste, before renewal</li>
+            <li>Unused, expiring and overused licenses in one view</li>
+            <li>Click any card to filter the table</li>
+            <li>Per tenant or across all tenants</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row">
-          <div class="feature-wide-img" style="flex: 1.97">
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 2.07">
             <img src="/images/LicensesOverview.png" alt="ORCHEX License Overview — unused licenses, idle seats, distribution and expiring subscriptions" />
             <div class="feature-sub-caption">
               <strong>Overview — click any card to filter the table</strong>
@@ -183,28 +190,23 @@
         <div class="feature-wide-header">
           <span class="feature-label">Identity Management</span>
           <h2>One row. Complete picture. Every number a filter.</h2>
-          <p>Most M365 portals split user details, mailbox, and MFA across three separate pages. ORCHEX consolidates it all in one row — under an overview that doubles as your filter.</p>
           <ul class="feature-list feature-list-cols">
-            <li>User identity, mailbox and MFA status in a single view</li>
-            <li>Cross-tenant user search and filtering</li>
-            <li>License assignment and usage tracking</li>
-            <li>Sign-in activity and last active status</li>
-            <li>Overview mode on every major page — one toggle switches between a single tenant and all tenants</li>
-            <li>Click any stat card and the table below is filtered and scrolled into view — no manual filtering</li>
-            <li>In All Tenants mode, click a tenant in any breakdown to scope everything to it</li>
-            <li>Click a user or group in the overview to open their full detail view — Reset restores your own filters</li>
+            <li>Identity, mailbox and MFA in one row</li>
+            <li>Search users across every tenant</li>
+            <li>Click any stat card to filter the list</li>
+            <li>Licenses and last sign-in at a glance</li>
           </ul>
         </div>
         <!-- flex grows track each shot's aspect ratio so the two images render
              at the same height despite different source dimensions. -->
-        <div class="feature-wide-img-row">
-          <div class="feature-wide-img" style="flex: 1.90">
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 2.02">
             <img src="/images/UsersOverview.png" alt="ORCHEX Users Overview — clickable stat cards, MFA coverage, mailbox storage and user growth" />
             <div class="feature-sub-caption">
               <strong>Overview — click a card to filter the table</strong>
             </div>
           </div>
-          <div class="feature-wide-img" style="flex: 2.43">
+          <div class="feature-wide-img" style="flex: 2.72">
             <img src="/images/Users.png" alt="ORCHEX Users — unified identity view" />
             <div class="feature-sub-caption">
               <strong>Users — the filtered result, one row per identity</strong>
@@ -217,25 +219,22 @@
       <div class="feature-wide">
         <div class="feature-wide-header">
           <span class="feature-label">User Forensics</span>
-          <h2>Investigate smarter. Analysis that knows your environment, not just the logs.</h2>
+          <h2>Analysis that knows your environment, not just the logs.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Risk-scored timeline — Critical, High, Medium, Low, Safe per event with inline trust context</li>
-            <li>Impossible travel — geolocation-aware, suppressed when both locations are in the user's expected countries</li>
-            <li>Trust enrichment — Safe Locations, User Exceptions, and Global IP Exceptions applied to each sign-in</li>
-            <li>Interactive map — sign-in locations plotted geographically, synced with timeline filters</li>
-            <li>Inbox rules audit — new and modified rules flagged for review</li>
-            <li>File activity — SharePoint and OneDrive operations in the investigation window</li>
-            <li>Mailbox activity — Exchange events and access patterns</li>
+            <li>Risk-scored sign-in timeline with an interactive map</li>
+            <li>Impossible travel that knows where your users should be</li>
+            <li>Trusted locations and exceptions cut the noise</li>
+            <li>Inbox rules, file and mailbox activity in one investigation</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row">
-          <div class="feature-wide-img" style="flex: 1.95">
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
+          <div class="feature-wide-img" style="flex: 1.63">
             <img src="/images/Forensic-impossible_travel.png" alt="ORCHEX User Forensics — sign-in timeline with impossible travel detection" />
             <div class="feature-sub-caption">
               <strong>Sign-In Analysis</strong>
             </div>
           </div>
-          <div class="feature-wide-img" style="flex: 1.71">
+          <div class="feature-wide-img" style="flex: 1.68">
             <img src="/images/Forensic.png" alt="ORCHEX User Forensics — structured investigation checklist" />
             <div class="feature-sub-caption">
               <strong>Forensic Checklist</strong>
@@ -250,14 +249,12 @@
           <span class="feature-label">Teams</span>
           <h2>Every team, and the storage it is actually using.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Storage and file count per team — the figure Microsoft makes you open each team to find</li>
-            <li>Smart filters: has guests, private or shared channels, multiple owners, inactive 90+ days, new</li>
-            <li>Tenant storage measured against its real quota, not an estimate</li>
-            <li>Click a team in the storage breakdown to open it, or a stat card to filter the table</li>
-            <li>Per tenant or across every tenant at once, and the filtered list exports to CSV</li>
+            <li>Real storage and file count for every team</li>
+            <li>Find teams with guests, no activity or many owners</li>
+            <li>Per tenant or all tenants, with CSV export</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row">
+        <div class="feature-wide-img-row feature-wide-img-row--facing">
           <div class="feature-wide-img" style="flex: 1.79">
             <img src="/images/TeamsOverview.png" alt="ORCHEX Teams Overview — tenant storage, visibility split and storage per team" />
             <div class="feature-sub-caption">
@@ -279,13 +276,12 @@
           <span class="feature-label">User Details</span>
           <h2>Every detail about a user, in one place.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Tabbed layout: Overview, Mailbox, MFA, Licenses, Sign-Ins, Roles, and more</li>
-            <li>Per-user tab preferences — auto-load or on-demand, per tab</li>
-            <li>Inline editing for display name, job title, department, phone, and office</li>
-            <li>Quick status cards for mailbox usage, MFA, privileged roles, and license count</li>
+            <li>Mailbox, MFA, licenses, sign-ins and roles in tabs</li>
+            <li>Edit user properties in place</li>
+            <li>Status cards show what needs attention</li>
           </ul>
         </div>
-        <div class="feature-wide-img feature-wide-img--narrow">
+        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow">
           <img src="/images/UserDetails.png" alt="ORCHEX User Details — tabbed per-user view with inline editing" />
         </div>
       </div>
@@ -294,15 +290,15 @@
       <div class="feature-wide">
         <div class="feature-wide-header">
           <span class="feature-label">User Lifecycle</span>
-          <h2>Onboard a new user in minutes. Offboard safely with one guided flow.</h2>
+          <h2>Onboard in minutes. Offboard safely.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Full review screen before any changes are applied</li>
-            <li>Assign licenses, groups, Teams and Distribution Lists in one flow</li>
-            <li>Offboarding checklist — mailbox reassignment, license reclaim, access removal</li>
-            <li>Copy settings from an existing user to match their setup instantly</li>
+            <li>Licenses, groups and Teams in one flow</li>
+            <li>Copy the setup of an existing user</li>
+            <li>Guided offboarding: mailbox, licenses and access</li>
+            <li>Review everything before it runs</li>
           </ul>
         </div>
-        <div class="feature-wide-img-row feature-wide-img-row--compact">
+        <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing">
           <div class="feature-wide-img" style="flex: 1.264">
             <img src="/images/UserOnboard.png" alt="ORCHEX User Onboarding — results" />
             <div class="feature-sub-caption">
@@ -318,79 +314,51 @@
         </div>
       </div>
 
-      <!-- 6. Security Assessment — tenant security posture -->
-      <div class="feature-wide">
-        <div class="feature-wide-header">
-          <span class="feature-label">Security Assessment</span>
-          <h2>Every tenant's security posture. One scheduled scan.</h2>
-          <ul class="feature-list feature-list-cols">
-            <li>Read-only checks across Exchange Online and Entra ID — email protection, authentication, guest access, privileged identity, audit readiness, data sharing</li>
-            <li>Grounded in recognised baselines — CISA SCuBA, CIS Microsoft 365, Microsoft Zero Trust — each check links to its source</li>
-            <li>Application attack surface covered: expired app credentials, high-privilege Graph permissions, risky OAuth consent grants — with the exact apps listed and App IDs ready to copy</li>
-            <li>Failing check with a matching ORCHEX standard? A badge shows whether automation already covers it — or is one click away</li>
-            <li>Runs on a schedule across all tenants, or on demand for a single one</li>
-            <li>Fully configurable — enable exactly the checks you want, exclude your own management apps by App ID</li>
-            <li>Compact triage view — the whole list at a glance, anything red stands out immediately</li>
-          </ul>
-        </div>
-        <div class="feature-wide-img-row">
-          <div class="feature-wide-img" style="flex: 1.93">
-            <img src="/images/SecurityAssesment.png" alt="ORCHEX Security Assessment — Exchange Online checks grouped by category with risk levels, baseline sources and standard badges" />
-          </div>
-          <div class="feature-wide-img" style="flex: 1.82">
-            <img src="/images/SecurityAssesmentConfig.png" alt="ORCHEX Security Assessment Config — toggle checks per category, with app exclusion lists for the application-security checks" />
-          </div>
-        </div>
-      </div>
-
       <!-- 7. CA Health — security continues -->
       <div class="feature-wide">
         <div class="feature-wide-header">
           <span class="feature-label">Conditional Access Health</span>
-          <h2>27 CA checks. Instant results. Step-by-step fix guides.</h2>
+          <h2>30+ CA checks. Instant results. Step-by-step fixes.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Grouped by severity — drill into issues without scrolling through passing checks</li>
-            <li>Step-by-step "How to Fix" guide for every finding, directly in the portal</li>
-            <li>MS Zero Trust Baseline tab — instant status of the 5 foundation policies every tenant should have</li>
-            <li>Sign-in Coverage tab — real sign-in data from the past 30 days split by CA Applied / No CA, with a per-user breakdown of unprotected sign-ins sorted by risk</li>
-            <li>P2-dependent checks (sign-in risk, user risk) auto-skipped on non-P2 tenants — no false positives</li>
+            <li>Findings grouped by severity</li>
+            <li>A "How to Fix" guide for every finding</li>
+            <li>Microsoft Zero Trust baseline at a glance</li>
+            <li>See which sign-ins no policy protects</li>
           </ul>
         </div>
-        <div class="feature-wide-img feature-wide-img--narrow">
-          <img src="/images/CAHealth.png" alt="ORCHEX CA Health — 27 checks grouped by severity with How to Fix guides and Sign-in Coverage" />
+        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow feature-wide-img--small">
+          <img src="/images/CAHealth.png" alt="ORCHEX CA Health — 30+ checks grouped by severity with How to Fix guides and Sign-in Coverage" />
         </div>
       </div>
 
-      <!-- 12. Enterprise Applications — credential management -->
-      <div class="feature-wide">
+      <!-- 12. Enterprise Applications — credential management . Hidden for now (2026-12-31) until there is a better screenshot: remove v-if="false" to show it. -->
+      <div v-if="false" class="feature-wide">
         <div class="feature-wide-header">
           <span class="feature-label">Enterprise Applications</span>
           <h2>Every app credential, across every tenant.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Certificate and secret counts per app, per tenant</li>
-            <li>Next expiry date with expired / expiring-soon indicators</li>
-            <li>Quick filters: All Creds Expired, Has Creds Expired</li>
-            <li>Drill into credentials or owners directly from any row</li>
+            <li>Certificates and secrets for every app</li>
+            <li>See what is expired or expiring next</li>
+            <li>Drill into credentials and owners from any row</li>
           </ul>
         </div>
-        <div class="feature-wide-img feature-wide-img--narrow">
+        <div class="feature-wide-img feature-wide-img--narrow feature-wide-img--glow">
           <img src="/images/EnterpriseApps.png" alt="ORCHEX Enterprise Applications — credential expiry across all tenants" />
         </div>
       </div>
 
       <!-- 9. Assisted Sign-in — unique support feature -->
       <div class="feature-row">
-        <div class="feature-img">
+        <div class="feature-img feature-wide-img--glow">
           <img src="/images/AssistedSignin.png" alt="ORCHEX Assisted Sign-in — temporary support session with countdown and audit trail" />
         </div>
         <div class="feature-text">
           <span class="feature-label">Support Access</span>
-          <h2>Sign in as a user to fix their session — safely, temporarily, and with a full audit trail.</h2>
+          <h2>Sign in as a user to fix their problem — safely and temporarily.</h2>
           <ul class="feature-list">
-            <li>Time-limited sessions — access is automatically revoked when the session expires</li>
-            <li>Full audit trail — who signed in, as whom, when, and for how long</li>
-            <li>One-click early revoke the moment the support task is done</li>
-            <li>Scoped permission — not tied to broad admin access</li>
+            <li>Time-limited, revoked automatically</li>
+            <li>Full audit trail of who, when and how long</li>
+            <li>Revoke with one click</li>
           </ul>
         </div>
       </div>
@@ -414,19 +382,29 @@
       </div>
 
       <!-- 10. Bulk Operations — efficiency -->
-      <div class="feature-row">
-        <div class="feature-img">
-          <img src="/images/BulkMode.png" alt="ORCHEX bulk operations — live per-item results with inline copy and CSV export" style="max-width: 420px; margin: 0 auto; display: block;" />
-        </div>
-        <div class="feature-text">
+      <div class="feature-wide">
+        <div class="feature-wide-header">
           <span class="feature-label">Bulk Operations</span>
           <h2>Act on many records at once — safely.</h2>
-          <ul class="feature-list">
-            <li>Live per-item success / failure breakdown</li>
-            <li>Reveal and copy sensitive results inline, or export everything to CSV</li>
-            <li>Admin-configurable guardrails — type-to-confirm threshold and a hard maximum on selected items</li>
-            <li>Runs in single-tenant and All Tenants mode</li>
+          <ul class="feature-list feature-list-cols">
+            <li>Live success or failure for every item</li>
+            <li>Copy results or export to CSV</li>
+            <li>Guardrails: type-to-confirm and a hard limit</li>
           </ul>
+        </div>
+        <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing feature-wide-img-row--small">
+          <div class="feature-wide-img" style="flex: 1.04">
+            <img src="/images/BulkGroupDelete.png" alt="ORCHEX bulk delete — warning, groups in use skipped and type-to-confirm" />
+            <div class="feature-sub-caption">
+              <strong>Confirm — see what will happen first</strong>
+            </div>
+          </div>
+          <div class="feature-wide-img" style="flex: 1.04">
+            <img src="/images/BulkMode.png" alt="ORCHEX bulk operations — live per-item results with inline copy and CSV export" />
+            <div class="feature-sub-caption">
+              <strong>Results — item by item</strong>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -435,14 +413,12 @@
         <div class="feature-wide-header">
           <span class="feature-label">AI Integration</span>
           <h2>Ask your AI about any tenant.</h2>
-          <p>Connects via MCP — any compatible AI client queries your M365 environment in plain language. Your data stays in your own Azure subscription.</p>
+          <p>Connect any MCP-compatible AI client. Your data stays in your own Azure subscription.</p>
           <ul class="feature-list feature-list-cols">
             <li>"Who are the Global Admins in tenant X?"</li>
-            <li>"Find all users named Smith across all tenants"</li>
             <li>"Does user@contoso.com have MFA enabled?"</li>
-            <li>"List disabled users that still have licenses assigned"</li>
+            <li>"List disabled users that still have licenses"</li>
             <li>"Which tenant does josh@fabrikam.com belong to?"</li>
-            <li>"Show me the mailbox size and forwarding config for this user"</li>
           </ul>
         </div>
       </div>
@@ -488,18 +464,18 @@
           <span class="feature-label">Portal Health</span>
           <h2>A dedicated page for what's happening inside your portal.</h2>
           <ul class="feature-list feature-list-cols">
-            <li>Critical and Warning severity — at a glance</li>
-            <li>30-day trend chart for incident history</li>
-            <li>Auto-resolves when the system recovers</li>
+            <li>Critical issues and warnings at a glance</li>
+            <li>30-day incident trend</li>
+            <li>Resolves itself when the system recovers</li>
           </ul>
         </div>
-        <div class="feature-wide-img">
+        <div class="feature-wide-img feature-wide-img--glow">
           <img src="/images/Health.png" alt="ORCHEX Portal Health — system task monitoring" />
         </div>
       </div>
 
       <div class="features-more">
-        <p>And more — mailbox management, transport rules, quarantine, app registrations, risky users, sign-in logs, and others. Not a mirror of every Microsoft admin portal, but a deliberate selection of what MSPs actually reach for every day.</p>
+        <p>And more: mailboxes, transport rules, quarantine, risky users and sign-in logs. Only what MSPs actually use every day.</p>
       </div>
 
     </section>
@@ -513,7 +489,7 @@
       <!-- Header -->
       <div class="pricing-header">
         <h1>Early access program.</h1>
-        <p>The pilot is live. A US-based MSP with a 10-person team managing ~100 tenants has been running ORCHEX in production for 60+ days. A few additional slots are open — everything included, preferential pricing locked in for 5 years.</p>
+        <p>The pilot is live. A few additional slots are open — everything included, preferential pricing locked in for 5 years.</p>
       </div>
 
 
@@ -546,7 +522,6 @@
             </div>
             <div class="pricing-pilot-rate-min">First 10 tenants included · then $8/tenant above 10 (standard: $12/tenant)</div>
           </div>
-          <p class="pricing-pilot-note" style="text-align:left; margin-top:-0.5rem;">A US-based MSP with a 10-person team managing ~100 tenants has been running ORCHEX in production for 60+ days.</p>
 
           <ul class="pricing-pilot-list">
             <li>All features fully unlocked</li>
@@ -709,7 +684,7 @@
     <!-- CONTACT -->
     <section class="contact">
       <h2>If this is the portal you've been looking for —</h2>
-      <p>The pilot is live. A US-based MSP with a 10-person team managing ~100 tenants has been running ORCHEX in production for the past 60+ days. A few slots are still open.</p>
+      <p>The pilot is live. A few slots are still open.</p>
       <a href="https://tally.so/r/dWABZA" target="_blank" class="btn-primary">Apply for Pilot</a>
     </section>
 
@@ -853,14 +828,40 @@ const faqItems = [
 
 /* HERO */
 .hero {
-  max-width: 780px;
-  margin: 0 auto;
-  padding: 32px 2rem 32px;
-  text-align: center;
+  display: grid;
+  grid-template-columns: minmax(0, 620px) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+  padding: 48px 0 96px max(2rem, calc((100vw - 1320px) / 2));
+  overflow-x: clip;
+}
+.hero-head {
+  grid-column: 1 / -1;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1.5rem;
+  text-align: center;
+  /* the grid has no right padding, so match the left one to centre on the page */
+  padding-right: max(2rem, calc((100vw - 1320px) / 2));
+}
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+.hero-shot {
+  perspective: 1800px;
+}
+.hero-shot img {
+  display: block;
+  width: 96%;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transform-origin: left center;
+  transform: rotateY(-16deg) rotateX(5deg) rotateZ(1deg);
+  box-shadow: -30px 40px 80px rgba(0, 0, 0, 0.55), 0 0 90px var(--accent-glow);
 }
 .hero-badge {
   display: inline-block;
@@ -875,10 +876,10 @@ const faqItems = [
   background: var(--accent-glow);
 }
 .hero-title {
-  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-size: clamp(2rem, 4vw, 3.5rem);
   font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
   color: var(--text);
 }
 .accent {
@@ -886,7 +887,7 @@ const faqItems = [
 }
 .hero-sub {
   font-size: 1.1rem;
-  line-height: 1.7;
+  line-height: 1.85;
   color: var(--text-muted);
   max-width: 560px;
 }
@@ -897,7 +898,6 @@ const faqItems = [
   align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
-  justify-content: center;
 }
 
 .hero-checklist {
@@ -905,9 +905,8 @@ const faqItems = [
   padding: 0;
   margin: 0;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.6rem 1.75rem;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 .hero-checklist li {
   font-size: 0.85rem;
@@ -922,10 +921,32 @@ const faqItems = [
   color: var(--accent);
   font-weight: 700;
 }
-.hero-trust {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  opacity: 0.75;
+
+/* HERO: stacked on narrow screens */
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 32px 2rem;
+    text-align: center;
+  }
+  .hero-head {
+    padding-right: 0;
+  }
+  .hero-copy {
+    align-items: center;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .hero-checklist {
+    align-items: center;
+  }
+  .hero-shot img {
+    width: 100%;
+    transform: none;
+  }
 }
 
 /* BUTTON */
@@ -1080,21 +1101,9 @@ const faqItems = [
   pointer-events: none;
 }
 
-/* STATISTICS */
-.stats-showcase {
-  padding: 60px 2rem 80px;
-}
-.stats-showcase-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 2.5rem;
-}
-
 /* HOW IT WORKS */
 .how-it-works {
-  padding: 40px 2rem;
+  padding: 28px 2rem;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
   background: var(--bg-card);
@@ -1102,15 +1111,15 @@ const faqItems = [
 .how-it-works-inner {
   max-width: 1100px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 3rem;
-  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
 }
 .how-header {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  align-items: center;
+  text-align: center;
 }
 .how-header h2 {
   font-size: clamp(1.2rem, 2vw, 1.5rem);
@@ -1125,15 +1134,18 @@ const faqItems = [
 .how-steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  gap: 2rem;
 }
 .how-step {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.75rem;
+  row-gap: 0.35rem;
+  align-content: start;
+  align-items: baseline;
 }
 .how-step-num {
-  font-size: 2rem;
+  font-size: 1.25rem;
   font-weight: 800;
   color: var(--accent);
   line-height: 1;
@@ -1145,8 +1157,9 @@ const faqItems = [
   color: var(--text);
 }
 .how-step p {
-  font-size: 0.9rem;
-  line-height: 1.75;
+  grid-column: 2;
+  font-size: 0.88rem;
+  line-height: 1.6;
   color: var(--text-muted);
 }
 @media (max-width: 768px) {
@@ -1200,6 +1213,23 @@ const faqItems = [
   margin-left: auto;
   margin-right: auto;
 }
+/* A single shot: the same blue glow as the paired ones, tipped slightly back */
+.feature-wide-img--glow {
+  perspective: 1800px;
+}
+.feature-img.feature-wide-img--glow img,
+.feature-wide-img--glow img {
+  box-shadow: 0 36px 70px rgba(0, 0, 0, 0.55), 0 0 70px var(--accent-glow);
+  transform: rotateX(7deg);
+}
+@media (max-width: 768px) {
+  .feature-wide-img--glow img {
+    transform: none;
+  }
+}
+.feature-wide-img--small {
+  max-width: 620px;
+}
 .feature-wide-img-row {
   display: flex;
   gap: 1.5rem;
@@ -1217,8 +1247,32 @@ const faqItems = [
    540px against the 300-400px everywhere else — because height is what the row's
    width buys when both images are portrait. Hold the row nearer the text column
    so the section keeps the page's rhythm. */
+/* Two shots turned toward each other, over a soft blue glow */
+.feature-wide-img-row--facing {
+  gap: 2rem;
+  align-items: center;
+  perspective: 2000px;
+}
+.feature-wide-img-row--facing img {
+  box-shadow: 0 36px 70px rgba(0, 0, 0, 0.55), 0 0 70px var(--accent-glow);
+}
+.feature-wide-img-row--facing .feature-wide-img:first-child img {
+  transform: rotateY(11deg);
+}
+.feature-wide-img-row--facing .feature-wide-img:last-child img {
+  transform: rotateY(-11deg);
+}
+@media (max-width: 768px) {
+  .feature-wide-img-row--facing .feature-wide-img img {
+    transform: none;
+  }
+}
 .feature-wide-img-row--compact {
   width: min(1050px, 94vw);
+}
+/* Dialog shots are small on screen already, so their row stays narrow */
+.feature-wide-img-row--small {
+  width: min(760px, 94vw);
 }
 .feature-wide-img .feature-sub-caption {
   margin-top: 1rem;
