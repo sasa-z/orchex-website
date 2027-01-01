@@ -747,7 +747,7 @@ function setActivePage(page) {
 }
 // A click on a screenshot shows it over the whole page; one listener covers every screenshot.
 const zoomed = ref(null)
-const ZOOMABLE = '.hero img, .feature-img img, .feature-wide-img img'
+const ZOOMABLE = '.feature-img img, .feature-wide-img img'
 function zoomImage(event) {
   const img = event.target.closest(ZOOMABLE)
   if (img) zoomed.value = { src: img.getAttribute('src'), alt: img.alt }
@@ -2337,7 +2337,6 @@ const faqItems = [
   font-size: 0.95rem;
 }
 /* Screenshot zoom */
-.hero img,
 .feature-img img,
 .feature-wide-img img {
   cursor: zoom-in;
