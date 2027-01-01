@@ -1,5 +1,5 @@
 <template>
-  <div class="site">
+  <div class="site" @click="zoomImage">
 
     <!-- NAV -->
     <nav class="nav">
@@ -91,7 +91,7 @@
           </ul>
         </div>
         <div class="feature-wide-img-row feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 2.27">
+          <div class="feature-wide-img" style="flex: 2.468">
             <img src="/images/Standards.png" alt="ORCHEX Standards Templates — enforce settings across all tenants" />
             <div class="feature-sub-caption">
               <strong>Standards Templates</strong>
@@ -149,7 +149,7 @@
           </ul>
         </div>
         <div class="feature-wide-img-row feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 2.29">
+          <div class="feature-wide-img" style="flex: 2.601">
             <img src="/images/SecurityAssesment.png" alt="ORCHEX Security Assessment — checks across all tenants with pass results, and one check opened to show its trend since the start" />
           </div>
           <div class="feature-wide-img" style="flex: 1.76">
@@ -171,13 +171,13 @@
           </ul>
         </div>
         <div class="feature-wide-img-row feature-wide-img-row--compact feature-wide-img-row--facing">
-          <div class="feature-wide-img" style="flex: 1.264">
+          <div class="feature-wide-img" style="flex: 1.66">
             <img src="/images/UserOnboard.png" alt="ORCHEX User Onboarding — results" />
             <div class="feature-sub-caption">
               <strong>Onboarding — Results</strong>
             </div>
           </div>
-          <div class="feature-wide-img" style="flex: 1.348">
+          <div class="feature-wide-img" style="flex: 1.749">
             <img src="/images/UserOffboard.png" alt="ORCHEX User Offboarding — configure actions" />
             <div class="feature-sub-caption">
               <strong>Offboarding — Configure Actions</strong>
@@ -207,7 +207,7 @@
               <strong>Overview — click a card to filter the table</strong>
             </div>
           </div>
-          <div class="feature-wide-img" style="flex: 2.72">
+          <div class="feature-wide-img" style="flex: 2.642">
             <img src="/images/Users.png" alt="ORCHEX Users — unified identity view" />
             <div class="feature-sub-caption">
               <strong>Users — the filtered result, one row per identity</strong>
@@ -321,8 +321,8 @@
         </div>
       </div>
 
-      <!-- 10. Bulk Operations — efficiency -->
-      <div class="feature-wide">
+      <!-- 10. Bulk Operations Hidden (2027-01-01) until there is a better pair of screenshots: remove v-if="false" to show it. -->
+      <div v-if="false" class="feature-wide">
         <div class="feature-wide-header">
           <span class="feature-label">Bulk Operations</span>
           <h2>Act on many records at once — safely.</h2>
@@ -510,7 +510,7 @@
             <p>Defender incidents, domain and DNS analysis, branded PDF client reports</p>
           </div>
         </div>
-        <p class="features-more-note">Built around what MSPs actually do every day.</p>
+        <p class="features-more-note">Bulk actions with live per-item results and type-to-confirm. Built around what MSPs actually do every day.</p>
       </div>
 
     </section>
@@ -730,17 +730,34 @@
       <a href="mailto:hello@orchex.app" class="footer-email">hello@orchex.app</a>
     </footer>
 
+    <div v-if="zoomed" class="zoom" role="dialog" aria-modal="true" :aria-label="zoomed.alt" @click="zoomed = null">
+      <img :src="zoomed.src" :alt="zoomed.alt" />
+    </div>
+
   </div>
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 const year = new Date().getFullYear()
 const activePage = ref('features')
 function setActivePage(page) {
   activePage.value = page
   window.scrollTo(0, 0)
 }
+// A click on a screenshot shows it over the whole page; one listener covers every screenshot.
+const zoomed = ref(null)
+const ZOOMABLE = '.hero img, .feature-img img, .feature-wide-img img'
+function zoomImage(event) {
+  const img = event.target.closest(ZOOMABLE)
+  if (img) zoomed.value = { src: img.getAttribute('src'), alt: img.alt }
+}
+function closeOnEscape(event) {
+  if (event.key === 'Escape') zoomed.value = null
+}
+watch(zoomed, (image) => { document.body.style.overflow = image ? 'hidden' : '' })
+onMounted(() => window.addEventListener('keydown', closeOnEscape))
+onUnmounted(() => window.removeEventListener('keydown', closeOnEscape))
 const openFaq = ref(null)
 const billingCycle = ref('annual')
 const tenantCount = ref(25)
@@ -1298,10 +1315,10 @@ const faqItems = [
   box-shadow: 0 36px 70px rgba(0, 0, 0, 0.55), 0 0 70px var(--accent-glow);
 }
 .feature-wide-img-row--facing .feature-wide-img:first-child img {
-  transform: rotateY(11deg);
+  transform: rotateY(16deg);
 }
 .feature-wide-img-row--facing .feature-wide-img:last-child img {
-  transform: rotateY(-11deg);
+  transform: rotateY(-16deg);
 }
 @media (max-width: 768px) {
   .feature-wide-img-row--facing .feature-wide-img img {
@@ -2318,5 +2335,36 @@ const faqItems = [
 .faq-page-cta p {
   color: var(--text-muted);
   font-size: 0.95rem;
+}
+/* Screenshot zoom */
+.hero img,
+.feature-img img,
+.feature-wide-img img {
+  cursor: zoom-in;
+}
+.zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.9);
+  cursor: zoom-out;
+}
+/* margin: auto centres the image and, unlike align-items, keeps its start reachable when it overflows. */
+.zoom img {
+  margin: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+/* Fitted to a phone screen the shot would be no larger than on the page, so it is panned instead. */
+@media (max-width: 768px) {
+  .zoom img {
+    flex-shrink: 0;
+    max-width: 250vw;
+    max-height: none;
+  }
 }
 </style>
